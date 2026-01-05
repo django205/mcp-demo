@@ -1,0 +1,12 @@
+{
+  "name": "ai-monorepo-ts",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:mcp": "npm --workspace packages/mcp-server run dev",
+    "dev:rag": "npm --workspace packages/rag-service run dev",
+    "dev:agent": "npm --workspace packages/agent-service run dev"
+  }
+}
